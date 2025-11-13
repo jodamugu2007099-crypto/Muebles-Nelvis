@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda tu cita</title>
+    <link rel="stylesheet" href="Css/Estilos.css">
+</head>
+<body>
+    <img src="Fotos/Logo.jpeg" alt="Logo" class="imagen-fija">
+    <h1 style="color: rgb(0, 0, 0); font-family: 'Franklin Gothic Medium'; font-size: 50px; text-align: center; font-style: italic;">Muebles y Ebanisteria Nelvi's</h1>
+    <nav>
+        <li><a href="Historia.html">Nuestra Historia</a></li>
+        <li><a href="Estilos.html">Estilos</a></li>
+        <li><a href="Contactenos.html">Contactenos</a></li>
+        <li><a href="Ubicacion.html">Ubícanos</a></li>
+            <li>
+                <a href="#">Servicio personalizado</a>
+                <ul class="submenu">
+                    <li><a href="Cotizar.html">Cotizar a tu estilo</a></li>
+                    <li><a href="Agenda.html">Agenda tu cita</a></li>
+                </ul>
+            </li>
+    </nav>
+    <div class="container">
+        <h1>Agenda tu cita</h1>
+        <form id="cotizacionForm" method="post" enctype="multipart/form-data">
+            <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Escribe aqui tu nombre" required>  
+            </select>
+            <label for="motivo">Motivo:</label>
+            <select name="motivo" id="motivo">
+                <option value="moderno">Remodelacion</option>
+                <option value="rustico">Diseño personalizado</option>
+                <option value="clasico">Otro</option>
+            </select>
+            <label for="fecha">Fecha:</label>
+            <input type="date" name="fecha" id="fecha"  required>
+            <label for="hora">Selecciona un hora (9am-5pm):</label>
+            <input type="time" name="hora" id="hora" required>
+            <label for="direccion">Direccion:</label>
+            <input type="direccion" name="direccion" id="direccion" placeholder="Ej: Cra 1A #17-57 barrio Centro-La Dorada,Caldas (diagonal a bomberos por al lado (atras)-casa rosada)" required>
+            <label for="descripcion">Descripción de la cita</label>
+            <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+            <label for="fileUpload">Imagen de referencia:</label>
+            <input type="file" name="fileUpload" id="fileUpload" accept="image/*, .pdf" onchange="previewImage(event)">
+            <div class="preview-container">
+                <img id="preview" src="#" alt="Vista previa" style="display:none;">
+            </div>
+            <button type="submit">Agendar Cita</button>
+        </form>
+        <div id="mensajeConfirmacion" class="hidden">
+            <p>¡Gracias por tu solicitud! En poco tiempo recibirás tu cotización en tu correo.</p>
+        </div>
+    </div>
+</body>   
+</html> 

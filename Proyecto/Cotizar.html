@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotiza con Muebles Nelvi's</title>
+    <link rel="stylesheet" href="Css/Estilos.css">
+</head>
+<body>
+    <img src="Fotos/Logo.jpeg" alt="Logo" class="imagen-fija">
+    <h1 style="color: rgb(0, 0, 0); font-family: 'Franklin Gothic Medium'; font-size: 50px; text-align: center; font-style: italic;">Muebles y Ebanisteria Nelvi's</h1>
+    <nav>
+        <li><a href="Inicio de sesion.html">Inicio de Sesión</a></li>
+        <li><a href="Historia.html">Nuestra Historia</a></li>
+        <li><a href="Estilos.html">Estilos</a></li>
+        <li><a href="Contactenos.html">Contactenos</a></li>
+        <li><a href="Ubicacion.html">Ubícanos</a></li>
+            <li>
+                <a href="#">Servicio personalizado</a>
+                <ul class="submenu">
+                    <li><a href="Cotizar.html">Cotizar a tu estilo</a></li>
+                    <li><a href="Agenda.html">Agenda tu cita</a></li>
+                </ul>
+            </li>
+    </nav>
+    <div class="container">
+        <h1>Solicita tu Cotización</h1>
+        <form id="cotizacionForm" action="Subir.php" method="post" enctype="multipart/form-data">
+            <label for="estilo">Selecciona el estilo:</label>
+            <select name="estilo" id="estilo">
+                <option value="moderno">Moderno</option>
+                <option value="rustico">Rústico</option>
+                <option value="minimalista">Minimalista</option>
+                <option value="clasico">Clásico</option>
+            </select>
+            <label for="material">Material:</label>
+            <select name="material" id="material">
+                <option value="cedro">Madera cedro</option>
+                <option value="Solera">Madera Solera</option>
+                <option value="Guayacan">Madera Guayacan</option>
+                <option value="RH">RH</option>
+                <option value="mdf">MDF</option>
+                <option value="Otro">Otro <option value="Otro"></option><input type="text" name="Otro" id="Otro" placeholder="¿Que otro material deseas?">
+            </select>
+            <label for="medidas">Medidas (cm):</label>
+            <input type="text" name="medidas" id="medidas" placeholder="Ej: Alto:85-Ancho:28-Fondo:50" required>
+            <label for="descripcion">Descripción del Proyecto:</label>
+            <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+            <label for="fileUpload">Sube tu plano o imagen de referencia:</label>
+            <input type="file" name="fileUpload" id="fileUpload" accept="image/*, .pdf" onchange="previewImage(event)">
+            <div class="preview-container">
+                <img id="preview" src="#" alt="Vista previa" style="display:none;">
+            </div>
+            <label for="email">Tu correo electrónico:</label>
+            <input type="email" name="email" id="email" placeholder="Ej: usuario@gmail.com" required>
+
+            <button type="submit">Solicitar Cotización</button>
+        </form>
+    </div>
+</body>   
+</html> 
